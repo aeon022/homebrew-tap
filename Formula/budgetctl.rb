@@ -5,21 +5,21 @@
 class Budgetctl < Formula
   desc "Budget tracking from your terminal - import bank CSVs, analyze spending"
   homepage "https://github.com/aeon022/budgetctl"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/budgetctl/releases/download/v0.2.0/budgetctl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "47d7bfa7a8960887aafcd16181eb807c85da66bfda1beb7f4da04b630afb694c"
+      url "https://github.com/aeon022/budgetctl/releases/download/v0.3.0/budgetctl_0.3.0_darwin_amd64.tar.gz"
+      sha256 "41ba093434023fb286101d81e17d07b161fc04165878a3829b3938d9ffb2ba6a"
 
       define_method(:install) do
         bin.install "budgetctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/budgetctl/releases/download/v0.2.0/budgetctl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "e95d66d55948c707f3be97507e72f9a72bd338bf3cd189d16d21a51b6b18cc3e"
+      url "https://github.com/aeon022/budgetctl/releases/download/v0.3.0/budgetctl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "6a20f4d662487ca586caa0b814b75bdbfcf39eab5ded97685deafa2d5d54d15a"
 
       define_method(:install) do
         bin.install "budgetctl"
@@ -29,15 +29,15 @@ class Budgetctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/budgetctl/releases/download/v0.2.0/budgetctl_0.2.0_linux_amd64.tar.gz"
-      sha256 "562a7841fd24c6d1a6195e4917f844139baf3dfc1314e1d215b86d5e1da47065"
+      url "https://github.com/aeon022/budgetctl/releases/download/v0.3.0/budgetctl_0.3.0_linux_amd64.tar.gz"
+      sha256 "ed2931b7bf3daec320856543079079f876dc79bfee7af094bc205055873ea150"
       define_method(:install) do
         bin.install "budgetctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/budgetctl/releases/download/v0.2.0/budgetctl_0.2.0_linux_arm64.tar.gz"
-      sha256 "aab6e0bd96d54072456ca2394301902d698ecdad1439c4f1abc38674ee2f9d34"
+      url "https://github.com/aeon022/budgetctl/releases/download/v0.3.0/budgetctl_0.3.0_linux_arm64.tar.gz"
+      sha256 "1a43273a81ac5cdb5e6109974a304bd4d314fedbfa0824317db493bd4d85b26c"
       define_method(:install) do
         bin.install "budgetctl"
       end
