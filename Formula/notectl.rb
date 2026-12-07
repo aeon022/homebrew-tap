@@ -5,21 +5,21 @@
 class Notectl < Formula
   desc "Notes from your terminal - write and read Obsidian vault notes"
   homepage "https://github.com/aeon022/notectl"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/notectl/releases/download/v0.2.0/notectl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "87ccbff04368b9d7ecf5cb475be08c6bdec482c48a5e02e9aba5ef84ef2c113a"
+      url "https://github.com/aeon022/notectl/releases/download/v0.3.0/notectl_0.3.0_darwin_amd64.tar.gz"
+      sha256 "6eccc5448a1f5c64973f44211a6a2a76e4e72d35972590bf8bd313480a1a1354"
 
       define_method(:install) do
         bin.install "notectl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/notectl/releases/download/v0.2.0/notectl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "211068719fab7ececd7928868a7ea40f6e77de912eed46aa7fd5b3bbcb9fee4e"
+      url "https://github.com/aeon022/notectl/releases/download/v0.3.0/notectl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "928f04f3614fb5f0e04f953ae9026719103c04b160d95828feb53dadbf10bd17"
 
       define_method(:install) do
         bin.install "notectl"
@@ -29,15 +29,15 @@ class Notectl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/notectl/releases/download/v0.2.0/notectl_0.2.0_linux_amd64.tar.gz"
-      sha256 "410d7c7c27b4e1a6ee5e06f0d59ae7d73f4b73a704d077f95a96b915e3438a92"
+      url "https://github.com/aeon022/notectl/releases/download/v0.3.0/notectl_0.3.0_linux_amd64.tar.gz"
+      sha256 "935a1669e733bb1e4293b785d6e2ae60084e3232b486e330d444473c8cc3a547"
       define_method(:install) do
         bin.install "notectl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/notectl/releases/download/v0.2.0/notectl_0.2.0_linux_arm64.tar.gz"
-      sha256 "4f5c9bffa073aa863310dba0df9943cc46d5840af68a2512abf2962444d727e0"
+      url "https://github.com/aeon022/notectl/releases/download/v0.3.0/notectl_0.3.0_linux_arm64.tar.gz"
+      sha256 "540069a04adf13997e8fbd344688f422debe69b5badf6b3c3cdc967bba413eab"
       define_method(:install) do
         bin.install "notectl"
       end
