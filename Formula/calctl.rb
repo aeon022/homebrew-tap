@@ -5,21 +5,21 @@
 class Calctl < Formula
   desc "Calendar management from your terminal - local-first CLI/TUI for Apple Calendar"
   homepage "https://github.com/aeon022/calctl"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/calctl/releases/download/v0.3.0/calctl_0.3.0_darwin_amd64.tar.gz"
-      sha256 "033d9cbe31502a69ffcd1f1cde42766331647cb63dfb3fb9fe76c176f5242bb2"
+      url "https://github.com/aeon022/calctl/releases/download/v0.3.1/calctl_0.3.1_darwin_amd64.tar.gz"
+      sha256 "47c6136c94484dea4fa3008c78ebeb6708f8bbf057bf44d975c8d0493bccbf52"
 
       define_method(:install) do
         bin.install "calctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/calctl/releases/download/v0.3.0/calctl_0.3.0_darwin_arm64.tar.gz"
-      sha256 "dca27df9e89d65d820b5c82ff45ff7341025fcf5e30af4aabb8ab1edef1d5d64"
+      url "https://github.com/aeon022/calctl/releases/download/v0.3.1/calctl_0.3.1_darwin_arm64.tar.gz"
+      sha256 "f85ab0f823a1ff4146fb43c791dc64549a2f376c29db43fb39f41ab4efe89d1d"
 
       define_method(:install) do
         bin.install "calctl"
@@ -29,15 +29,15 @@ class Calctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/calctl/releases/download/v0.3.0/calctl_0.3.0_linux_amd64.tar.gz"
-      sha256 "fe4c9c71966be509e0147d221ab17d945a660a537a1a2069f987600279192b43"
+      url "https://github.com/aeon022/calctl/releases/download/v0.3.1/calctl_0.3.1_linux_amd64.tar.gz"
+      sha256 "a8155c258886d10deed71b376a28188bd12c1f9d0c94c952ae56a772515824ad"
       define_method(:install) do
         bin.install "calctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/calctl/releases/download/v0.3.0/calctl_0.3.0_linux_arm64.tar.gz"
-      sha256 "b190fc6d78f512d4f57ae1ff10955bf0fd4a27257ffdda609ff1b48dfdbb8b5f"
+      url "https://github.com/aeon022/calctl/releases/download/v0.3.1/calctl_0.3.1_linux_arm64.tar.gz"
+      sha256 "ea71bfed8fce9d33db36bcb922e22239a0764a4d35091ea857e1e1762b752eb4"
       define_method(:install) do
         bin.install "calctl"
       end
