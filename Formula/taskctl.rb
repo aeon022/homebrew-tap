@@ -5,21 +5,21 @@
 class Taskctl < Formula
   desc "Task management from your terminal - syncs with Apple Reminders"
   homepage "https://github.com/aeon022/taskctl"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/taskctl/releases/download/v0.3.0/taskctl_0.3.0_darwin_amd64.tar.gz"
-      sha256 "41f8f13f3c2ec94653230e241a8a6ba7fbe104d2748635aa41e58eacadccec31"
+      url "https://github.com/aeon022/taskctl/releases/download/v0.3.1/taskctl_0.3.1_darwin_amd64.tar.gz"
+      sha256 "adc8d202ca8a29916780ae4e89cc40fd3fff15bd7dec4662d9c40eb29cf8a936"
 
       define_method(:install) do
         bin.install "taskctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/taskctl/releases/download/v0.3.0/taskctl_0.3.0_darwin_arm64.tar.gz"
-      sha256 "b05dae11f5485b98cb6efdf9321d0c29741d29b451847da77760ee802290b5fa"
+      url "https://github.com/aeon022/taskctl/releases/download/v0.3.1/taskctl_0.3.1_darwin_arm64.tar.gz"
+      sha256 "3208c52866a639ac60e30d931228144133bca49a16c214eed7f4f0a316d1815a"
 
       define_method(:install) do
         bin.install "taskctl"
@@ -29,15 +29,15 @@ class Taskctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/taskctl/releases/download/v0.3.0/taskctl_0.3.0_linux_amd64.tar.gz"
-      sha256 "374f27ec44121a56bc912104bdf5a65db4397289c55b99238f782d61d61022dd"
+      url "https://github.com/aeon022/taskctl/releases/download/v0.3.1/taskctl_0.3.1_linux_amd64.tar.gz"
+      sha256 "c883ea0146c8455faddcad8227d279ff91d2e2465f634a4f48c299787ac6c198"
       define_method(:install) do
         bin.install "taskctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/taskctl/releases/download/v0.3.0/taskctl_0.3.0_linux_arm64.tar.gz"
-      sha256 "efcfe0cd12f10055c0e190a7e1612d65d46a3bbe0f45a4c06613ca1f4aa0c4a3"
+      url "https://github.com/aeon022/taskctl/releases/download/v0.3.1/taskctl_0.3.1_linux_arm64.tar.gz"
+      sha256 "93bbbaf82e78501e94ace86fbfc2ca9ba2a5b4a268aa11e1987228d277826421"
       define_method(:install) do
         bin.install "taskctl"
       end
