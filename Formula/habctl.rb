@@ -5,21 +5,21 @@
 class Habctl < Formula
   desc "Habit tracker for the terminal - streaks, AI coaching, MCP tools"
   homepage "https://github.com/aeon022/habctl"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/habctl/releases/download/v0.2.0/habctl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "33d16e4be5c5eb7d1a122848e17c2574d5af72c69cd9f50654e1def3e279c5ae"
+      url "https://github.com/aeon022/habctl/releases/download/v0.3.0/habctl_0.3.0_darwin_amd64.tar.gz"
+      sha256 "ae29d8f44dbe580e6b7db374e60925850088adbdf91a2a131f05a5b51cb6c165"
 
       define_method(:install) do
         bin.install "habctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/habctl/releases/download/v0.2.0/habctl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "0d3a6e9921528c4838e9304f426913f862ac7968208c86b5927bc36b812594bd"
+      url "https://github.com/aeon022/habctl/releases/download/v0.3.0/habctl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "6b01143622ea0466a8202c25b1627d768fd024a4a5d07502f2e5f4ee2cac6a53"
 
       define_method(:install) do
         bin.install "habctl"
@@ -29,15 +29,15 @@ class Habctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/habctl/releases/download/v0.2.0/habctl_0.2.0_linux_amd64.tar.gz"
-      sha256 "e7abea16708b6227ae70bd48d845486997596df9c7f2e4e56af50693ea3dc576"
+      url "https://github.com/aeon022/habctl/releases/download/v0.3.0/habctl_0.3.0_linux_amd64.tar.gz"
+      sha256 "43946d82bbb94c4f3820460c35e8b589bcf37cab477004345c0b2ad74d51dbd6"
       define_method(:install) do
         bin.install "habctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/habctl/releases/download/v0.2.0/habctl_0.2.0_linux_arm64.tar.gz"
-      sha256 "2701aaa3511c55a49c9dfcb26d899bf6588c736cda3d028f89846b03b0989b76"
+      url "https://github.com/aeon022/habctl/releases/download/v0.3.0/habctl_0.3.0_linux_arm64.tar.gz"
+      sha256 "0c0c9308af3648ca90159eb7ce3c9dd0f52396c30daff055abbc653ede21516d"
       define_method(:install) do
         bin.install "habctl"
       end
