@@ -5,41 +5,53 @@
 class Postctl < Formula
   desc "Social media from your terminal - write posts in Markdown, schedule and publish"
   homepage "https://github.com/aeon022/postctl"
-  version "0.4.1"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/postctl/releases/download/v0.4.1/postctl_0.4.1_darwin_amd64.tar.gz"
-      sha256 "cf861b7595922e1e1b657cb073dabda01ffc58bc9cd743fecd84d6cec40b780c"
+      url "https://github.com/aeon022/postctl/releases/download/v0.5.0/postctl_0.5.0_darwin_amd64.tar.gz"
+      sha256 "9689c7e76ab2d9c12c5dcb8faa56997df12a702ecad2f8801e0fd3461994e7d4"
 
       define_method(:install) do
         bin.install "postctl"
+        bash_completion.install "completions/postctl.bash" => "postctl"
+        zsh_completion.install "completions/postctl.zsh" => "_postctl"
+        fish_completion.install "completions/postctl.fish"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/postctl/releases/download/v0.4.1/postctl_0.4.1_darwin_arm64.tar.gz"
-      sha256 "66ab1cef3db50a2e9a0cedf4348d3acd628b66821812fb8117f2f14674dd517d"
+      url "https://github.com/aeon022/postctl/releases/download/v0.5.0/postctl_0.5.0_darwin_arm64.tar.gz"
+      sha256 "b8cb02295a5bdc74814331eda9f9d179d9c8866b0198d5e5896ede66688803db"
 
       define_method(:install) do
         bin.install "postctl"
+        bash_completion.install "completions/postctl.bash" => "postctl"
+        zsh_completion.install "completions/postctl.zsh" => "_postctl"
+        fish_completion.install "completions/postctl.fish"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/postctl/releases/download/v0.4.1/postctl_0.4.1_linux_amd64.tar.gz"
-      sha256 "161ab701ed95ae09679087a3437e35e2868b07d29070e88a788a3257aaa6892a"
+      url "https://github.com/aeon022/postctl/releases/download/v0.5.0/postctl_0.5.0_linux_amd64.tar.gz"
+      sha256 "80b78407ffafbe0f5d59799a0f866ab10d97f8f2c489265d9b5a75b9f7824922"
       define_method(:install) do
         bin.install "postctl"
+        bash_completion.install "completions/postctl.bash" => "postctl"
+        zsh_completion.install "completions/postctl.zsh" => "_postctl"
+        fish_completion.install "completions/postctl.fish"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/postctl/releases/download/v0.4.1/postctl_0.4.1_linux_arm64.tar.gz"
-      sha256 "53ced5afdf9749d7a80e7e76c98a0672661725b896583d4e528d627633625482"
+      url "https://github.com/aeon022/postctl/releases/download/v0.5.0/postctl_0.5.0_linux_arm64.tar.gz"
+      sha256 "0d58b3a6e5c0121f42ab5074dd655a88c19e88e79a85e8c1d14b5252dbb69c6c"
       define_method(:install) do
         bin.install "postctl"
+        bash_completion.install "completions/postctl.bash" => "postctl"
+        zsh_completion.install "completions/postctl.zsh" => "_postctl"
+        fish_completion.install "completions/postctl.fish"
       end
     end
   end
