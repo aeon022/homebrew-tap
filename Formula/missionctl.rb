@@ -5,41 +5,53 @@
 class Missionctl < Formula
   desc "Umbrella CLI for the missionctl suite - doctor, status, setup wizard"
   homepage "https://github.com/aeon022/missionctl"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.1.0/missionctl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "bd925bad443fcafff97973f6a5702c6a2ab7dc93f41cb577c6bb0f10e66505a8"
+      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.2.0/missionctl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "67ac948d32f578e68f9f5850ceca4e0837199108c6a67526e3a843d0c273f7df"
 
       define_method(:install) do
         bin.install "missionctl"
+        bash_completion.install "completions/missionctl.bash" => "missionctl"
+        zsh_completion.install "completions/missionctl.zsh" => "_missionctl"
+        fish_completion.install "completions/missionctl.fish"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.1.0/missionctl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1722a27c1b239a333e4f84b51598c420cd062054f7cc69f54facd92bf2186878"
+      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.2.0/missionctl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "a7d27a3719804bccd6e871c0a5877732679cd237ed1161b4e7abdc4c54aa3a84"
 
       define_method(:install) do
         bin.install "missionctl"
+        bash_completion.install "completions/missionctl.bash" => "missionctl"
+        zsh_completion.install "completions/missionctl.zsh" => "_missionctl"
+        fish_completion.install "completions/missionctl.fish"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.1.0/missionctl_0.1.0_linux_amd64.tar.gz"
-      sha256 "4959acc381437255c26ca82e8ccb17a0abc43828b8ea8a75f1293137cff43f3b"
+      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.2.0/missionctl_0.2.0_linux_amd64.tar.gz"
+      sha256 "bd23648811664e3a821d4e2ad480612c9ed3d518c577fc2d61eeec04a71b437d"
       define_method(:install) do
         bin.install "missionctl"
+        bash_completion.install "completions/missionctl.bash" => "missionctl"
+        zsh_completion.install "completions/missionctl.zsh" => "_missionctl"
+        fish_completion.install "completions/missionctl.fish"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.1.0/missionctl_0.1.0_linux_arm64.tar.gz"
-      sha256 "e9c6e2ab0d80f0066db1f7f7e88a960bdba0961a0576ccf9ae677136a2c68ba8"
+      url "https://github.com/aeon022/missionctl-cli/releases/download/v0.2.0/missionctl_0.2.0_linux_arm64.tar.gz"
+      sha256 "2914ff5f2babe63e98f294334d562bcbee336fa638ddaabfd509d99ce91cd50c"
       define_method(:install) do
         bin.install "missionctl"
+        bash_completion.install "completions/missionctl.bash" => "missionctl"
+        zsh_completion.install "completions/missionctl.zsh" => "_missionctl"
+        fish_completion.install "completions/missionctl.fish"
       end
     end
   end
