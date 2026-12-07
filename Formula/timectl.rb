@@ -5,21 +5,21 @@
 class Timectl < Formula
   desc "Terminal time tracker - start/stop timers, weekly breakdown, MCP server"
   homepage "https://github.com/aeon022/timectl"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/timectl/releases/download/v0.2.0/timectl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "434b63245672d7709211d2f5caeb0a2187f3ce17b562124447f69265c0836c79"
+      url "https://github.com/aeon022/timectl/releases/download/v0.3.0/timectl_0.3.0_darwin_amd64.tar.gz"
+      sha256 "100434e48fd06b91e0ba07ed6c5881c9a16e37ad6e31fea2e9bf94099e0f94ae"
 
       define_method(:install) do
         bin.install "timectl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/timectl/releases/download/v0.2.0/timectl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "90862700133120207662710cdedc2c70047ccb4e214c4bf1ce0959e53894685a"
+      url "https://github.com/aeon022/timectl/releases/download/v0.3.0/timectl_0.3.0_darwin_arm64.tar.gz"
+      sha256 "dc55f1c7a1c7372a2513047cf77e31349e6dde3db395b804db2fecc2e37474d3"
 
       define_method(:install) do
         bin.install "timectl"
@@ -29,15 +29,15 @@ class Timectl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/timectl/releases/download/v0.2.0/timectl_0.2.0_linux_amd64.tar.gz"
-      sha256 "c7aa90e50ea06ea9f586818cb02ae51ffd1b18688c496bd85a9f7fec86717497"
+      url "https://github.com/aeon022/timectl/releases/download/v0.3.0/timectl_0.3.0_linux_amd64.tar.gz"
+      sha256 "1e5e1e209e12d9b079c8667a21cabeb4627521363014b3f71641e8809020e7ad"
       define_method(:install) do
         bin.install "timectl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/timectl/releases/download/v0.2.0/timectl_0.2.0_linux_arm64.tar.gz"
-      sha256 "cc4e4abf0caaa78aac191a5c0349852c05cb7deb665c47581706fb0e0ce2bdcb"
+      url "https://github.com/aeon022/timectl/releases/download/v0.3.0/timectl_0.3.0_linux_arm64.tar.gz"
+      sha256 "f6f9eaf6db5d03367e3ace9a80c609db7b66a27303b359ed146be7425bbb99b8"
       define_method(:install) do
         bin.install "timectl"
       end
