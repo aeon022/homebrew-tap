@@ -5,21 +5,21 @@
 class Mailctl < Formula
   desc "Email from your terminal - send and read email from Markdown files"
   homepage "https://github.com/aeon022/mailctl"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aeon022/mailctl/releases/download/v0.3.0/mailctl_0.3.0_darwin_amd64.tar.gz"
-      sha256 "38e379e4edb5fc7bb2dc875d5eb457240fb1b39786a2af266748d666dd43cdfc"
+      url "https://github.com/aeon022/mailctl/releases/download/v0.3.1/mailctl_0.3.1_darwin_amd64.tar.gz"
+      sha256 "0de7a21aed2cf8048349efa477adaef6b4a9f1ddfc47309615b5b124eebc507b"
 
       define_method(:install) do
         bin.install "mailctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aeon022/mailctl/releases/download/v0.3.0/mailctl_0.3.0_darwin_arm64.tar.gz"
-      sha256 "63c48179e7fae9bee02667cf7ed1ac66d650868430a331dc50f250a1b73a3100"
+      url "https://github.com/aeon022/mailctl/releases/download/v0.3.1/mailctl_0.3.1_darwin_arm64.tar.gz"
+      sha256 "3dbe0c98fead42a38504d8de023affac1ffe98706b930eaf4cbab4aa769acb65"
 
       define_method(:install) do
         bin.install "mailctl"
@@ -29,15 +29,15 @@ class Mailctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/mailctl/releases/download/v0.3.0/mailctl_0.3.0_linux_amd64.tar.gz"
-      sha256 "ce96941477452528e66cd8850c37ed60bddb85b03767af264a681fec212beb92"
+      url "https://github.com/aeon022/mailctl/releases/download/v0.3.1/mailctl_0.3.1_linux_amd64.tar.gz"
+      sha256 "5930f368b570c60e4b8241e792eb853005dda4df0092fbffeccc000038285623"
       define_method(:install) do
         bin.install "mailctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aeon022/mailctl/releases/download/v0.3.0/mailctl_0.3.0_linux_arm64.tar.gz"
-      sha256 "b61fd3a3d5962eba99f8d0893ba7d40a65d257866cfec9de53db18558123d96b"
+      url "https://github.com/aeon022/mailctl/releases/download/v0.3.1/mailctl_0.3.1_linux_arm64.tar.gz"
+      sha256 "8d8bc7558ed60f52d26c07aeff5c701cdeaf576d451dd2e7663f3e8e03b0ee87"
       define_method(:install) do
         bin.install "mailctl"
       end
